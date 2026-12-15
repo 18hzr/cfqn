@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&family=Chewy&display=swap');
+:root{--moss:#4B6B2A;--ogre:#7BA23F;--lime:#B6D957;--mud:#5A3E22;--wood:#7A5230;--cream:#F4EBC8;--onion:#E9D8A6;--gold:#F2C14E;--ink:#2B2314;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;font-family:'Fredoka',Verdana,sans-serif;color:var(--ink);line-height:1.6;min-height:100vh;
+background:radial-gradient(circle at 20% 10%,#5E8A33 0,transparent 40%),radial-gradient(circle at 80% 70%,#3E5E22 0,transparent 45%),linear-gradient(#2F4A1E,#1B2D10);background-attachment:fixed;}
+h1,h2,h3,.logo{font-family:'Chewy','Fredoka',cursive;letter-spacing:.5px;}
+a{color:var(--moss);}
+/* светлячки */
+#flies{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
+#flies span{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px 4px rgba(242,193,78,.8);animation:fly linear infinite;opacity:.0;}
+@keyframes fly{0%{transform:translate(0,0);opacity:0}15%{opacity:1}50%{transform:translate(60px,-80px);opacity:.6}85%{opacity:1}100%{transform:translate(-30px,-160px);opacity:0}}
+/* шапка-доски */
+header{position:sticky;top:0;z-index:20;background:repeating-linear-gradient(90deg,#7A5230 0 60px,#6B4527 60px 62px);border-bottom:6px solid var(--mud);box-shadow:0 6px 14px rgba(0,0,0,.5);}
+.bar{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;}
+.logo{font-size:1.9rem;color:var(--lime);text-shadow:2px 2px 0 var(--mud);text-decoration:none;}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
+nav a{color:var(--cream);text-decoration:none;padding:6px 14px;border-radius:20px;font-weight:500;transition:.2s;}
+nav a:hover,nav a.active{background:var(--ogre);color:#fff;transform:rotate(-2deg);}
+.cart{background:var(--gold);color:var(--ink);border-radius:20px;padding:6px 14px;font-weight:700;}
+main{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:30px 20px;}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center;background:var(--cream);border:6px solid var(--mud);border-radius:30px;padding:30px;box-shadow:0 10px 0 var(--mud),0 20px 30px rgba(0,0,0,.5);}
+.hero h1{font-size:3rem;margin:0;color:var(--moss);line-height:1.1;text-shadow:3px 3px 0 var(--onion);}
+.hero p{font-size:1.15rem;}
+.hero svg{width:100%;height:auto;border-radius:20px;border:4px solid var(--mud);}
+.btn{display:inline-block;background:var(--ogre);color:#fff;border:0;border-bottom:5px solid var(--moss);border-radius:16px;padding:12px 26px;font:700 1.1rem 'Fredoka',sans-serif;cursor:pointer;text-decoration:none;transition:.15s;}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);background:#8DB84A;}
+.btn:active{transform:translateY(2px);border-bottom-width:2px;}
+.btn.gold{background:var(--gold);color:var(--ink);border-bottom-color:#B8891B;}
+.promo{margin:28px 0;background:var(--gold);color:var(--ink);border:4px dashed var(--mud);border-radius:20px;padding:14px 20px;text-align:center;font-size:1.2rem;font-weight:700;cursor:pointer;transform:rotate(-1deg);}
+.promo small{display:block;font-weight:400;}
+h2.sec{color:var(--lime);font-size:2.2rem;text-align:center;text-shadow:3px 3px 0 #1B2D10;margin:40px 0 20px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;}
+.card{background:var(--cream);border:4px solid var(--mud);border-radius:24px;padding:20px;text-align:center;box-shadow:0 6px 0 var(--mud);transition:.2s;}
+.card:hover{transform:translateY(-8px) rotate(1deg);}
+.card .ico{font-size:3.4rem;width:100px;height:100px;line-height:100px;margin:0 auto 8px;background:var(--onion);border-radius:50%;border:4px solid var(--ogre);}
+.card h3{margin:6px 0;color:var(--moss);font-size:1.4rem;}
+.price{font-size:1.5rem;font-weight:700;color:#B5541A;}
+/* луковые слои */
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:l;}
+.layer{position:relative;background:linear-gradient(135deg,var(--onion),#F8F0D2);border:3px solid var(--wood);border-radius:50% 50% 24px 24px/40% 40% 24px 24px;padding:28px 20px 20px;text-align:center;}
+.layer b{display:block;font-family:'Chewy';font-size:1.3rem;color:var(--moss);}
+/* каталог */
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:24px;}
+.filters button{background:var(--onion);border:3px solid var(--wood);border-radius:20px;padding:8px 18px;font:500 1rem 'Fredoka';cursor:pointer;}
+.filters button.on,.filters button:hover{background:var(--ogre);color:#fff;}
+.card.hide{display:none;}
+/* обычные панели */
+.panel{background:var(--cream);border:5px solid var(--mud);border-radius:26px;padding:24px 30px;box-shadow:0 8px 0 var(--mud);margin-bottom:26px;}
+.panel h2{color:var(--moss);margin-top:0;font-size:2rem;}
+.hours{width:100%;border-collapse:collapse;}
+.hours td{padding:8px 12px;border-bottom:2px dotted var(--wood);}
+input,textarea{width:100%;padding:10px 14px;margin:6px 0 14px;border:3px solid var(--wood);border-radius:14px;font:1rem 'Fredoka';background:#FFFBEA;}
+label{font-weight:700;color:var(--moss);}
+/* уведомление */
+#toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,120px);background:var(--ink);color:var(--lime);padding:12px 26px;border-radius:30px;border:3px solid var(--lime);z-index:50;transition:.4s;font-weight:700;}
+#toast.show{transform:translate(-50%,0);}
+/* низ */
+footer{position:relative;z-index:1;background:repeating-linear-gradient(90deg,#5A3E22 0 60px,#4E3419 60px 62px);border-top:8px solid var(--ogre);color:var(--cream);padding:26px 20px;margin-top:40px;}
+footer .in{max-width:1100px;margin:0 auto;}
+footer a{color:var(--gold);}
+footer ul{margin:6px 0;padding-left:22px;}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:2.3rem}}

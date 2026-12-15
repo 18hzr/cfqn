@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — Болотная Удочка</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="flies"></div>
+<header><div class="bar"><a class="logo" href="index.html">🎣 Болотная Удочка</a><nav><a href="index.html">Главная</a><a href="catalog.html" class="active">Каталог</a><a href="about.html">О болоте</a><a href="contacts.html">Контакты</a><span class="cart">🧺 <span id="cartCount">0</span></span></nav></div></header>
+<main>
+<h2 class="sec">Каталог снаряжения</h2>
+<div class="filters">
+<button class="on" data-f="all">Всё</button><button data-f="rod">🎣 Удилища</button><button data-f="reel">⚙️ Катушки</button><button data-f="lure">🐸 Приманки</button><button data-f="wear">🥾 Одежда</button><button data-f="acc">🧰 Аксессуары</button>
+</div>
+<div class="grid">
+<div class="card" data-cat="rod"><div class="ico">🎣</div><h3>Спиннинг «Болотный Король»</h3><p>Лёгкий композитный бланк, 2,4 м.</p><div class="price">4 990 ₽</div><br><button class="btn buy" data-name="Спиннинг «Болотный Король»">В корзину</button></div>
+<div class="card" data-cat="rod"><div class="ico">🪄</div><h3>Нахлыстовое удилище «Волшебная палочка»</h3><p>Для тех, кто любит ловить красиво.</p><div class="price">6 700 ₽</div><br><button class="btn buy" data-name="Нахлыстовое удилище «Волшебная палочка»">В корзину</button></div>
+<div class="card" data-cat="reel"><div class="ico">🧅</div><h3>Катушка «Луковица»</h3><p>Много слоёв плавности хода.</p><div class="price">3 290 ₽</div><br><button class="btn buy" data-name="Катушка «Луковица»">В корзину</button></div>
+<div class="card" data-cat="reel"><div class="ico">⚙️</div><h3>Катушка «Шестерёнка»</h3><p>Мультипликатор для тяжёлых трофеев.</p><div class="price">5 450 ₽</div><br><button class="btn buy" data-name="Катушка «Шестерёнка»">В корзину</button></div>
+<div class="card" data-cat="lure"><div class="ico">🐸</div><h3>Воблер «Жабка-Квакушка»</h3><p>Щука влюбляется с первого заброса.</p><div class="price">590 ₽</div><br><button class="btn buy" data-name="Воблер «Жабка-Квакушка»">В корзину</button></div>
+<div class="card" data-cat="lure"><div class="ico">🪰</div><h3>Набор мушек «Болотные огоньки»</h3><p>10 ярких мушек для нахлыста.</p><div class="price">690 ₽</div><br><button class="btn buy" data-name="Набор мушек «Болотные огоньки»">В корзину</button></div>
+<div class="card" data-cat="lure"><div class="ico">🧀</div><h3>Прикормка «Вонючка №5»</h3><p>Рыбе нравится, соседям — не очень.</p><div class="price">290 ₽</div><br><button class="btn buy" data-name="Прикормка «Вонючка №5»">В корзину</button></div>
+<div class="card" data-cat="wear"><div class="ico">🥾</div><h3>Сапоги-заброды «Топь»</h3><p>Не промокают, даже если шагнуть в омут.</p><div class="price">5 900 ₽</div><br><button class="btn buy" data-name="Сапоги-заброды «Топь»">В корзину</button></div>
+<div class="card" data-cat="wear"><div class="ico">🧥</div><h3>Куртка «Туман»</h3><p>Непродуваемая, цвета болотной тины.</p><div class="price">4 200 ₽</div><br><button class="btn buy" data-name="Куртка «Туман»">В корзину</button></div>
+<div class="card" data-cat="acc"><div class="ico">🪝</div><h3>Набор крючков «Кусь»</h3><p>50 острых крючков разных размеров.</p><div class="price">390 ₽</div><br><button class="btn buy" data-name="Набор крючков «Кусь»">В корзину</button></div>
+<div class="card" data-cat="acc"><div class="ico">🧵</div><h3>Леска «Тина»</h3><p>Прочная плетёнка, 150 м.</p><div class="price">450 ₽</div><br><button class="btn buy" data-name="Леска «Тина»">В корзину</button></div>
+<div class="card" data-cat="acc"><div class="ico">🥅</div><h3>Подсачек «Золотая сеть»</h3><p>Складной, с удобной ручкой.</p><div class="price">1 290 ₽</div><br><button class="btn buy" data-name="Подсачек «Золотая сеть»">В корзину</button></div>
+<div class="card" data-cat="acc"><div class="ico">🏮</div><h3>Фонарь «Светлячок»</h3><p>Для ночной рыбалки и поиска башмаков.</p><div class="price">890 ₽</div><br><button class="btn buy" data-name="Фонарь «Светлячок»">В корзину</button></div>
+<div class="card" data-cat="acc"><div class="ico">🧰</div><h3>Ящик «Хижина»</h3><p>Все снасти в одном месте.</p><div class="price">2 490 ₽</div><br><button class="btn buy" data-name="Ящик «Хижина»">В корзину</button></div>
+</div>
+</main>
+<footer><div class="in">
+<b>Внешние источники информации</b>
+<ul>
+<li><a href="https://ru.wikipedia.org/wiki/Рыбалка" target="_blank">Рыбалка — Википедия</a></li>
+<li><a href="https://ru.wikipedia.org/wiki/Спиннинг" target="_blank">Спиннинг — Википедия</a></li>
+<li><a href="https://ru.wikipedia.org/wiki/Нахлыст" target="_blank">Нахлыст — Википедия</a></li>
+</ul>
+<p>Магазин вымышленный, создан в учебных целях. © <span id="year">2026</span> Попов М.И., 26-ИБ-01</p>
+</div></footer>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
